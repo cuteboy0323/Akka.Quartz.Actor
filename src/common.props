@@ -13,9 +13,9 @@ upgraded to Quartz.NET 3.6.2</PackageReleaseNotes>
     </NoWarn>
   </PropertyGroup>
   <PropertyGroup>
-    <AkkaVersion>1.5.1</AkkaVersion>
+    <AkkaVersion>1.5.68</AkkaVersion>
     <QuartzVersion>3.6.2</QuartzVersion>
-    <XunitVersion>2.4.2</XunitVersion>
+    <XunitVersion>2.8.1</XunitVersion>
     <XunitRunnerVersion>2.4.5</XunitRunnerVersion>
     <TestSdkVersion>17.5.0</TestSdkVersion>
   </PropertyGroup>
